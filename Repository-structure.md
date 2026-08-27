@@ -1,6 +1,3 @@
-
-### 3) Page `Repository-structure`
-
 ```markdown
 # Repository structure
 
