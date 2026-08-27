@@ -1,5 +1,5 @@
 
-### 5) Page `Troubleshooting`
+### 4) Page `Troubleshooting`
 
 ```markdown
 # Troubleshooting
