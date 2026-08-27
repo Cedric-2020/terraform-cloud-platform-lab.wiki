@@ -1,17 +1,18 @@
-# Terraform Cloud Platform Lab Wiki
+# Terraform Cloud Platform Lab
 
-This wiki documents the design, validation workflow, and operational considerations of the `terraform-cloud-platform-lab` repository.
+This wiki documents the architecture, validation workflow, repository structure and operational considerations of the `terraform-cloud-platform-lab` project.
 
 ## Purpose
 
 The goal of this lab is to demonstrate production-oriented Terraform practices:
 
-- reusable modules
+- reusable Terraform modules
 - environment separation
 - AWS networking
 - CI validation with GitHub Actions
-- infrastructure review and troubleshooting
+- infrastructure troubleshooting
 - production-readiness considerations
+- clear documentation and operational thinking
 
 ## Current architecture
 
