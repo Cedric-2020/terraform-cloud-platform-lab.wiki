@@ -1,6 +1,4 @@
 
-### 2) Page `Architecture`
-
 ```markdown
 # Architecture
 
